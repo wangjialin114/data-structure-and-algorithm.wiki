@@ -1,4 +1,4 @@
-Welcome to HUSTStudio!
+Welcome to Data-Structure-and Algorithm.
 #Description
 This project is wrote when i was studying Data Structure and Algorithm.
 Most of the codes are refferred to the book[Algorithm Fourth Edition]( http://algs4.cs.princeton.edu/home/).
